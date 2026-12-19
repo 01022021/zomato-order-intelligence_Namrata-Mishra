@@ -1,4 +1,8 @@
 # Zomato Order Intelligence Platform
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-scikit--learn-orange)
+![API](https://img.shields.io/badge/API-FastAPI-green)
+![Status](https://img.shields.io/badge/Project-Completed-success)
 
 An end-to-end machine learning project for delivery-time prediction, cancellation-risk prediction, customer intelligence, and customer support assistance.
 
@@ -10,6 +14,21 @@ An end-to-end machine learning project for delivery-time prediction, cancellatio
 - **Part D:** Support ticket classification, document retrieval, and safety guardrails.
 - **Part E:** FastAPI application, monitoring, drift analysis, fairness checks, privacy audit, and release gates.
 
+## Project Architecture
+
+Raw Data
+   ↓
+Data Cleaning and EDA
+   ↓
+Feature Engineering
+   ↓
+Machine Learning Models
+   ↓
+Customer Intelligence and Support Assistant
+   ↓
+FastAPI Prediction Services
+   ↓
+Monitoring, Drift, Fairness and Privacy Checks
 ## Technology Stack
 
 Python 3.12, pandas, NumPy, scikit-learn, XGBoost, SHAP, FastAPI, Pydantic, Uvicorn and Joblib.
