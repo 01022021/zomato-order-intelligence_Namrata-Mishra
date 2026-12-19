@@ -117,4 +117,5 @@ A Dockerfile is included, but Docker deployment has not been verified. The suppo
 
 ## Conclusion
 
-This project demonstrates an end-to-end ML workflow covering data preparation, predictive modelling, customer intelligence, support retrieval, API development, MLOps monitoring and responsible-AI checks.
+This project demonstrates an end-to-end machine learning workflow, from data preparation and exploratory analysis to model development, API integration, customer intelligence, monitoring, and responsible AI validation.
+It showcases practical applications of Python, machine learning, MLOps, and API development in a food-delivery business scenario.
