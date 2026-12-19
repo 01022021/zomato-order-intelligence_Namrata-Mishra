@@ -33,6 +33,14 @@ Monitoring, Drift, Fairness and Privacy Checks
 
 Python 3.12, pandas, NumPy, scikit-learn, XGBoost, SHAP, FastAPI, Pydantic, Uvicorn and Joblib.
 
+## Key Achievements
+
+- Improved ETA prediction RMSE by 56.52% over baseline.
+- Achieved 3.71x baseline PR-AUC for cancellation-risk prediction.
+- Implemented customer segmentation using KMeans.
+- Built a retrieval-based customer support assistant.
+- Passed 11/11 MLOps release gates.
+- Successfully tested 200 monitoring requests.
 ## Model Results
 
 ### ETA Prediction
