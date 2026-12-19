@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+logs/predictions.jsonl
+chroma_db/
+.chroma/
+.pytest_cache/
+.ipynb_checkpoints/

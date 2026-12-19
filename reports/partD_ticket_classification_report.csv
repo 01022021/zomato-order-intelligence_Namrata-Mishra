@@ -1,0 +1,10 @@
+,precision,recall,f1-score,support
+account,1.0,1.0,1.0,19.0
+delivery_delay,1.0,1.0,1.0,19.0
+food_quality,1.0,1.0,1.0,19.0
+payment_failure,1.0,1.0,1.0,21.0
+refund,1.0,1.0,1.0,20.0
+wrong_item,1.0,1.0,1.0,22.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,120.0
+weighted avg,1.0,1.0,1.0,120.0

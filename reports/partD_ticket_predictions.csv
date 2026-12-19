@@ -1,0 +1,121 @@
+ticket_text,actual_category,predicted_category
+received a different dish,wrong_item,wrong_item
+you sent the wrong order this is the third time,wrong_item,wrong_item
+card declined but amount debited this is the third time,payment_failure,payment_failure
+want to delete my account please help,account,account
+wallet balance deducted without order please help,payment_failure,payment_failure
+money was deducted but order failed order placed yesterday,payment_failure,payment_failure
+OTP not coming to my number please help,account,account
+pizza was soggy and undercooked this is the third time,food_quality,food_quality
+pizza was soggy and undercooked,food_quality,food_quality
+biryani tasted bad and smelled off urgent,food_quality,food_quality
+payment failed twice on UPI this is the third time,payment_failure,payment_failure
+found a hair in my food urgent,food_quality,food_quality
+please refund the amount for this order very disappointed,refund,refund
+change my phone number please help,account,account
+received a different dish order placed yesterday,wrong_item,wrong_item
+biryani tasted bad and smelled off please help,food_quality,food_quality
+my order is very late this is the third time,delivery_delay,delivery_delay
+card declined but amount debited urgent,payment_failure,payment_failure
+my order is very late very disappointed,delivery_delay,delivery_delay
+biryani tasted bad and smelled off,food_quality,food_quality
+money was deducted but order failed order placed yesterday,payment_failure,payment_failure
+I want my money back this is the third time,refund,refund
+please refund the amount for this order urgent,refund,refund
+half of the items are missing,wrong_item,wrong_item
+rider has not reached yet this is the third time,delivery_delay,delivery_delay
+charged two times for one order urgent,payment_failure,payment_failure
+want to delete my account please help,account,account
+delivery time keeps increasing urgent,delivery_delay,delivery_delay
+need reimbursement for the order very disappointed,refund,refund
+an item is missing from my bag urgent,wrong_item,wrong_item
+please refund the amount for this order order placed yesterday,refund,refund
+cannot log in to my account,account,account
+my order is very late please help,delivery_delay,delivery_delay
+refund not received yet,refund,refund
+change my phone number urgent,account,account
+cannot log in to my account this is the third time,account,account
+how do I get a refund for cancelled order please help,refund,refund
+card declined but amount debited urgent,payment_failure,payment_failure
+please refund the amount for this order this is the third time,refund,refund
+rider has not reached yet urgent,delivery_delay,delivery_delay
+my order is very late order placed yesterday,delivery_delay,delivery_delay
+refund not received yet urgent,refund,refund
+pizza was soggy and undercooked urgent,food_quality,food_quality
+you sent the wrong order,wrong_item,wrong_item
+pizza was soggy and undercooked very disappointed,food_quality,food_quality
+money was deducted but order failed this is the third time,payment_failure,payment_failure
+you sent the wrong order order placed yesterday,wrong_item,wrong_item
+an item is missing from my bag please help,wrong_item,wrong_item
+card declined but amount debited this is the third time,payment_failure,payment_failure
+wallet balance deducted without order this is the third time,payment_failure,payment_failure
+payment failed twice on UPI please help,payment_failure,payment_failure
+please refund the amount for this order order placed yesterday,refund,refund
+pizza was soggy and undercooked please help,food_quality,food_quality
+need reimbursement for the order,refund,refund
+still waiting for my order since long order placed yesterday,delivery_delay,delivery_delay
+you sent the wrong order,wrong_item,wrong_item
+wallet balance deducted without order please help,payment_failure,payment_failure
+cannot log in to my account very disappointed,account,account
+I want my money back very disappointed,refund,refund
+refund not received yet please help,refund,refund
+food arrived after an hour order placed yesterday,delivery_delay,delivery_delay
+the food was cold and stale order placed yesterday,food_quality,food_quality
+found a hair in my food order placed yesterday,food_quality,food_quality
+cannot log in to my account order placed yesterday,account,account
+refund not received yet,refund,refund
+biryani tasted bad and smelled off this is the third time,food_quality,food_quality
+want to delete my account this is the third time,account,account
+half of the items are missing very disappointed,wrong_item,wrong_item
+food arrived after an hour very disappointed,delivery_delay,delivery_delay
+an item is missing from my bag please help,wrong_item,wrong_item
+please refund the amount for this order order placed yesterday,refund,refund
+you sent the wrong order very disappointed,wrong_item,wrong_item
+charged two times for one order,payment_failure,payment_failure
+payment failed twice on UPI please help,payment_failure,payment_failure
+an item is missing from my bag please help,wrong_item,wrong_item
+OTP not coming to my number,account,account
+found a hair in my food please help,food_quality,food_quality
+my order has someone else's food this is the third time,wrong_item,wrong_item
+my order is very late urgent,delivery_delay,delivery_delay
+payment failed twice on UPI urgent,payment_failure,payment_failure
+want to delete my account very disappointed,account,account
+half of the items are missing please help,wrong_item,wrong_item
+an item is missing from my bag please help,wrong_item,wrong_item
+cannot log in to my account please help,account,account
+my order is very late very disappointed,delivery_delay,delivery_delay
+wallet balance deducted without order please help,payment_failure,payment_failure
+how do I get a refund for cancelled order order placed yesterday,refund,refund
+the food was cold and stale urgent,food_quality,food_quality
+rider has not reached yet order placed yesterday,delivery_delay,delivery_delay
+need reimbursement for the order please help,refund,refund
+still waiting for my order since long please help,delivery_delay,delivery_delay
+received a different dish very disappointed,wrong_item,wrong_item
+want to delete my account this is the third time,account,account
+biryani tasted bad and smelled off very disappointed,food_quality,food_quality
+card declined but amount debited order placed yesterday,payment_failure,payment_failure
+an item is missing from my bag,wrong_item,wrong_item
+an item is missing from my bag order placed yesterday,wrong_item,wrong_item
+received a different dish urgent,wrong_item,wrong_item
+half of the items are missing,wrong_item,wrong_item
+OTP not coming to my number,account,account
+delivery time keeps increasing,delivery_delay,delivery_delay
+update my saved address urgent,account,account
+the food was cold and stale please help,food_quality,food_quality
+very oily and poor quality food,food_quality,food_quality
+need reimbursement for the order,refund,refund
+received a different dish this is the third time,wrong_item,wrong_item
+pizza was soggy and undercooked,food_quality,food_quality
+still waiting for my order since long please help,delivery_delay,delivery_delay
+cannot log in to my account this is the third time,account,account
+rider has not reached yet this is the third time,delivery_delay,delivery_delay
+how do I get a refund for cancelled order order placed yesterday,refund,refund
+card declined but amount debited,payment_failure,payment_failure
+change my phone number very disappointed,account,account
+cannot log in to my account urgent,account,account
+charged two times for one order order placed yesterday,payment_failure,payment_failure
+please refund the amount for this order this is the third time,refund,refund
+payment failed twice on UPI,payment_failure,payment_failure
+still waiting for my order since long,delivery_delay,delivery_delay
+pizza was soggy and undercooked order placed yesterday,food_quality,food_quality
+delivery time keeps increasing order placed yesterday,delivery_delay,delivery_delay

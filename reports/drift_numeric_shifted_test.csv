@@ -1,0 +1,7 @@
+feature,ks_statistic,ks_p_value,psi,bins,status
+items,0.012894,0.905101,0.000916,7,No drift
+order_value_inr,0.012463,0.930631,0.001493,10,No drift
+distance_km,0.635502,0.0,9.629831,10,Significant drift
+prep_time_min,0.012129,0.945597,0.002354,10,No drift
+rider_load,0.019318,0.491173,0.002319,5,No drift
+promo_used,0.005812,1.0,0.0,1,No drift

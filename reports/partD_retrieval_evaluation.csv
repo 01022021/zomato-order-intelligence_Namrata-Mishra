@@ -1,0 +1,5 @@
+retriever,questions,hit_rate_at_1,hit_rate_at_3,hit_rate_at_5,MRR_at_5
+TF-IDF,16,0.8125,0.875,0.9375,0.859375
+BM25,16,0.8125,0.875,0.9375,0.859375
+Hybrid,16,1.0,1.0,1.0,1.0
+Cross-encoder fallback,16,1.0,1.0,1.0,1.0

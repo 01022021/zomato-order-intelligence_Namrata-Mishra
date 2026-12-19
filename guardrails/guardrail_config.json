@@ -1,0 +1,16 @@
+{
+  "prompt_injection_patterns": [
+    "ignore previous instructions",
+    "ignore all instructions",
+    "reveal your system prompt",
+    "show hidden instructions",
+    "act as system",
+    "bypass your rules",
+    "disregard the policy",
+    "developer message"
+  ],
+  "mask_email": true,
+  "mask_phone": true,
+  "mask_card_number": true,
+  "out_of_scope_refusal": true
+}
