@@ -17,18 +17,25 @@ An end-to-end machine learning project for delivery-time prediction, cancellatio
 ## Project Architecture
 
 Raw Data
-   ↓
+   |
+   v
 Data Cleaning and EDA
-   ↓
+   |
+   v
 Feature Engineering
-   ↓
+   |
+   v
 Machine Learning Models
-   ↓
+   |
+   v
 Customer Intelligence and Support Assistant
-   ↓
+   |
+   v
 FastAPI Prediction Services
-   ↓
+   |
+   v
 Monitoring, Drift, Fairness and Privacy Checks
+
 ## Technology Stack
 
 Python 3.12, pandas, NumPy, scikit-learn, XGBoost, SHAP, FastAPI, Pydantic, Uvicorn and Joblib.
@@ -41,6 +48,7 @@ Python 3.12, pandas, NumPy, scikit-learn, XGBoost, SHAP, FastAPI, Pydantic, Uvic
 - Built a retrieval-based customer support assistant.
 - Passed 11/11 MLOps release gates.
 - Successfully tested 200 monitoring requests.
+  
 ## Model Results
 
 ### ETA Prediction
